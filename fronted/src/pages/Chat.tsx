@@ -1,7 +1,7 @@
-import { FormEvent, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Send, Bot, User, Sparkles, BookOpen } from 'lucide-react';
 import { api } from '../api';
-import { Material } from '../types';
+import type { Material } from '../types';
 
 interface Msg {
   id: number;
